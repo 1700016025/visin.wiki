@@ -44,3 +44,6 @@
    - Buat file *application/views/visin.php* dan isi dengan kode berikut
 ![image](https://user-images.githubusercontent.com/61131073/79757109-8ec9e700-82a6-11ea-8bbe-8072e2e226d0.png)
    - Buat file *application/controllers/Visin.php* dan isi dengan kode dibawah ini. Fungsi $this->load->view('visin'); akan menampilkan view ke file views/visin.php
+![image](https://user-images.githubusercontent.com/61131073/79757612-46f78f80-82a7-11ea-9e7b-6e599f8ea740.png)
+   - Update file application/config/routes.php. Cari baris kode yang berisi $route['default_controller'] = 'welcome'; dan ganti menjadi $route['default_controller'] = 'visin';. Ini akan membuat default controller mengarah ke Visin.php sehingga saat diakses melalui browser localhost/visin-gcharts maka akan mengarah ke halaman visin
+   - Yeah! Uikit sudah berhasil dipasang di Codeigniter. Kode pada langkah 4 akan membuat spinner yang berada di tengah halaman.
