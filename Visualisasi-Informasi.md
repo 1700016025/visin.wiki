@@ -52,3 +52,4 @@
    Instalasi Google Charts
    - Lampirkan tautan librari Javascript pada elemen head. Update file *application/views/visin.php*:
 ![image](https://user-images.githubusercontent.com/61131073/79758449-5f1bde80-82a8-11ea-94b1-b3da245f0730.png)
+   - Buat sample grafik berikut ini untuk memeriksa apakah librari sudah berhasil diintegrasikan kedalam Codeigniter. Update file *application/views/visin.php*
