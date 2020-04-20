@@ -21,3 +21,9 @@ Visualisasi data merupakan representasi visual dan teknik interaksi dengan meman
    - Codeigniter v3.x.x (PHP Framework)
    - Uikit v3.x.x (UI Framework)
    - Google Charts (Visualization Framework)
+
+   Syarat Pengembangan
+   1. Web Service (Misal: Apache). Jika belum memiliki, Anda dapat memasangnya melalui pihak ketiga misalnya Xampp.
+   2. PHP (otomatis tersedia jika menggunakan Xampp).
+   3. Mysql (otomatis tersedia jika menggunakan Xampp).
+
