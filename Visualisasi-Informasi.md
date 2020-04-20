@@ -39,8 +39,8 @@
    - Unduh Uikit dari web resmi. Versi yang kita gunakan adalah Uikit Versi 3.
    - Buat folder pada proyek Codeigniter dengan nama vendor. Simpan folder CSS dan JS dari Uikit kedalam folder 
      vendor/uikit/.
-   - Buka file application/config/autoload.php dan cari baris kode $autoload['helper']=array(). Update menjadi 
+   - Buka file *application/config/autoload.php* dan cari baris kode $autoload['helper']=array(). Update menjadi 
      $autoload['helper']=array('url') agar fungsi-fungsi berkaitan dengan URL dan URI dapat berfungsi seperti base_url().
-   - Buat file application/views/visin.php dan isi dengan kode berikut
+   - Buat file *application/views/visin.php* dan isi dengan kode berikut
 ![image](https://user-images.githubusercontent.com/61131073/79757109-8ec9e700-82a6-11ea-8bbe-8072e2e226d0.png)
    - Buat file *application/controllers/Visin.php* dan isi dengan kode dibawah ini. Fungsi $this->load->view('visin'); akan menampilkan view ke file views/visin.php
