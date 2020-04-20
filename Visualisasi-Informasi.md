@@ -6,7 +6,7 @@ Visualisasi data merupakan representasi visual dan teknik interaksi dengan meman
  
    Apa yang akan dibuat?
       
-      link foto
+   ![image](https://user-images.githubusercontent.com/61131073/79754337-52948780-82a2-11ea-9c79-87e5102750ac.png)
    
    Untuk Apa Visualisasi Data?
    Manfaat dari visualisasi data diantaranya adalah:
