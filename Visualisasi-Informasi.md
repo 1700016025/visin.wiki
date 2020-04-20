@@ -42,3 +42,4 @@
    - Buka file application/config/autoload.php dan cari baris kode $autoload['helper']=array(). Update menjadi 
      $autoload['helper']=array('url') agar fungsi-fungsi berkaitan dengan URL dan URI dapat berfungsi seperti base_url().
    - Buat file application/views/visin.php dan isi dengan kode berikut
+![image](https://user-images.githubusercontent.com/61131073/79757109-8ec9e700-82a6-11ea-8bbe-8072e2e226d0.png)
