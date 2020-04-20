@@ -47,3 +47,7 @@
 ![image](https://user-images.githubusercontent.com/61131073/79757612-46f78f80-82a7-11ea-9e7b-6e599f8ea740.png)
    - Update file application/config/routes.php. Cari baris kode yang berisi $route['default_controller'] = 'welcome'; dan ganti menjadi $route['default_controller'] = 'visin';. Ini akan membuat default controller mengarah ke Visin.php sehingga saat diakses melalui browser localhost/visin-gcharts maka akan mengarah ke halaman visin
    - Yeah! Uikit sudah berhasil dipasang di Codeigniter. Kode pada langkah 4 akan membuat spinner yang berada di tengah halaman.
+![image](https://user-images.githubusercontent.com/61131073/79757868-95a52980-82a7-11ea-88f4-75cb2a5dbed6.png)
+
+   Instalasi Google Charts
+   - Lampirkan tautan librari Javascript pada elemen head. Update file *application/views/visin.php*:
