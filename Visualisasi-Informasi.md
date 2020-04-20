@@ -2,7 +2,10 @@
 
 ![image](https://user-images.githubusercontent.com/61131073/79753013-2e37ab80-82a0-11ea-9520-fd03e294467d.png)
 
-Visualisasi data merupakan representasi visual dan teknik interaksi dengan memanfaatkan indera penglihatan manusia yang diolah dalam pikiran sehingga memungkinkan pengguna dapat melihat, menjelajahi, dan memahami sejumlah besar informasi sekaligus.Visualisasi informasi membantu pengguna untuk memperoleh pengetahuan melalui berbagai macam variabel data yang disajikan dalam bentuk grafis.
+  Visualisasi data merupakan representasi visual dan teknik interaksi dengan memanfaatkan indera penglihatan manusia yang 
+  diolah dalam pikiran sehingga memungkinkan pengguna dapat melihat, menjelajahi, dan memahami sejumlah besar informasi 
+  sekaligus.Visualisasi informasi membantu pengguna untuk memperoleh pengetahuan melalui berbagai macam variabel data yang 
+  disajikan dalam bentuk grafis.
  
    Apa yang akan dibuat?
       
@@ -23,7 +26,7 @@ Visualisasi data merupakan representasi visual dan teknik interaksi dengan meman
    - Google Charts (Visualization Framework)
 
    Syarat Pengembangan
-   1) Web Service (Misal: Apache). Jika belum memiliki, Anda dapat memasangnya melalui pihak ketiga misalnya Xampp.
-   2) PHP (otomatis tersedia jika menggunakan Xampp).
-   3) Mysql (otomatis tersedia jika menggunakan Xampp).
+   - Web Service (Misal: Apache). Jika belum memiliki, Anda dapat memasangnya melalui pihak ketiga misalnya Xampp.
+   - PHP (otomatis tersedia jika menggunakan Xampp).
+   - Mysql (otomatis tersedia jika menggunakan Xampp).
 
