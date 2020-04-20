@@ -55,4 +55,5 @@
    - Buat sample grafik berikut ini untuk memeriksa apakah librari sudah berhasil diintegrasikan kedalam Codeigniter. Update file *application/views/visin.php*
 ![image](https://user-images.githubusercontent.com/61131073/79758952-fe40d600-82a8-11ea-86aa-c03e93dc5fb2.png)
 ![image](https://user-images.githubusercontent.com/61131073/79758980-0731a780-82a9-11ea-9fa8-a41aece5ebfa.png)
-   - Akses melalui localhost/visin-gcharts. Yups! Visualisasi pertama kita berhasil ditampilkan.![image](https://user-images.githubusercontent.com/61131073/79759212-57106e80-82a9-11ea-9dd5-07d62f65b23b.png)
+   - Akses melalui localhost/visin-gcharts. Yups! Visualisasi pertama kita berhasil ditampilkan.
+![image](https://user-images.githubusercontent.com/61131073/79759212-57106e80-82a9-11ea-9dd5-07d62f65b23b.png)
