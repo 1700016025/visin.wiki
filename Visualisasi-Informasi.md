@@ -30,3 +30,15 @@
    - PHP (otomatis tersedia jika menggunakan Xampp).
    - Mysql (otomatis tersedia jika menggunakan Xampp).
 
+   Instalasi Codeigniter
+   - Unduh file master Codeigniter v3.x.x
+   - Extrak file CI dan letakkan folder CI pada folder htdocs Xampp. Nama folder yang kita gunakan adalah visin-gcharts.
+   = Pastikan Xampp sudah berjalan dan akses melalui browser ke alamat localhost/visin-gcharts.
+
+   Instalasi Uikit
+   - Unduh Uikit dari web resmi. Versi yang kita gunakan adalah Uikit Versi 3.
+   - Buat folder pada proyek Codeigniter dengan nama vendor. Simpan folder CSS dan JS dari Uikit kedalam folder 
+     vendor/uikit/.
+   - Buka file application/config/autoload.php dan cari baris kode $autoload['helper']=array(). Update menjadi 
+     $autoload['helper']=array('url') agar fungsi-fungsi berkaitan dengan URL dan URI dapat berfungsi seperti base_url().
+   - Buat file application/views/visin.php dan isi dengan kode berikut
