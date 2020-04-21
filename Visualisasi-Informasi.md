@@ -152,8 +152,10 @@
 8. Data Penjualan Berdasarkan Produk
 
   - Update file *controllers/Visin.php*
-link
+![image](https://user-images.githubusercontent.com/61131073/79869573-81773000-836c-11ea-98d3-073a798b16a7.png)
+![image](https://user-images.githubusercontent.com/61131073/79869577-85a34d80-836c-11ea-965e-fb86d2837485.png)
+
   - Update file *views/visin.php*
-link
+![image](https://user-images.githubusercontent.com/61131073/79869585-8b992e80-836c-11ea-8c8b-335edce48320.png)
   - Tampilan hasil:
-link
+![image](https://user-images.githubusercontent.com/61131073/79869603-8fc54c00-836c-11ea-9c76-609c977c6d7f.png)
