@@ -95,3 +95,10 @@
      - Bagaimana data penjualan berdasdarkan sales.
      - Bagaimana data penjualan berdasarkan produk.
      - Bagaimana data penjualan berdasarkan bulan di tahun tertentu.
+
+5. Menentukan Layout Visualisasi
+
+   Layout visualisasi kita susun berdasarkan problem statemen yang sudah dibuat. Studi kasus ini 
+   menggunakan 5 problem statement sehingga akan menghasilkan 5 grafik visualisasi. Kita perlu 
+   menyusun layout dalam Codeigniter yang kita buat. Update file visin.php menjadi seperti kode 
+   berikut:
