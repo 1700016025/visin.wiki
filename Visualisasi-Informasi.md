@@ -141,11 +141,10 @@
    Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga 
    menjadi seperti berikut:
 ![image](https://user-images.githubusercontent.com/61131073/79868682-327ccb00-836b-11ea-9254-f574bfa66478.png)
-
 ![image](https://user-images.githubusercontent.com/61131073/79868697-3872ac00-836b-11ea-9955-8157918255fd.png)
 
    Update juga file view/visin.php menjadi seperti kode berikut:
-link
+![image](https://user-images.githubusercontent.com/61131073/79868997-afa84000-836b-11ea-8ba7-3ae24fbad519.png)
 
-Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
-link
+   Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
+![image](https://user-images.githubusercontent.com/61131073/79869005-b46cf400-836b-11ea-9083-02e32e2af990.png)
