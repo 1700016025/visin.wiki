@@ -86,3 +86,12 @@
       - Mengakses data row yang diperlukan. Dalam kasus ini data row berada pada index 2 dan 
         variabel data.
       - Variabel $data=$dataJson[2]->data; merupakan variabel yang akan kita olah lebih lanjut.
+
+4. Menyusun Problem Statement
+
+   Berdasarkan data row yang sudah kita peroleh, problem statement dapat kita susun. Problem 
+   statement yang mungkin diperoleh dari data row terebut diantaranya adalah:
+     - Bagaimana data penjualan berdasarkan region.
+     - Bagaimana data penjualan berdasdarkan sales.
+     - Bagaimana data penjualan berdasarkan produk.
+     - Bagaimana data penjualan berdasarkan bulan di tahun tertentu.
