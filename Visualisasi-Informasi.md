@@ -74,4 +74,8 @@
    - Untuk sementara kode $this->load->view('visin'); dinonaktifkan terlebih dahulu untuk 
      memeriksa apakah file json sudah berhasil dibaca. Pembacaan file json tersebut menggunakan 
      fungsi file_get_contens(). Buka browser utuk memastikan file berhasil terbaca.
-
+![image](https://user-images.githubusercontent.com/61131073/79826296-43efb400-8326-11ea-9f03-aee178208a49.png)
+     Selanjutnya adalah memahami struktur data json untuk dilakukan konversi sesuai dengan 
+     struktur yang sesuai dengan data row yang diharapkan.
+   - Memahami Struktur Data JSON
+     Struktur data yang berhasil dibaca adalah sebagai berikut:
