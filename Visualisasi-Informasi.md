@@ -135,3 +135,7 @@
 ![image](https://user-images.githubusercontent.com/61131073/79828885-a946a380-832c-11ea-8537-bac61692410c.png)
      Jalankan browser maka akan terlihat tampilan seperti berikut:
 ![image](https://user-images.githubusercontent.com/61131073/79828896-aea3ee00-832c-11ea-9a5d-cc7b9079fad5.png)
+
+7. Data Penjualan Berdasarkan Sales
+
+   Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
