@@ -119,7 +119,7 @@
 ![image](https://user-images.githubusercontent.com/61131073/79827412-27a14680-8329-11ea-8daf-a6fc1c39bd10.png)
     Perhitungan tabulasi menggunakan fungsi region($data). Buka browser maka akan muncul hasil 
     sebagai berikut:
-![image](https://user-images.githubusercontent.com/61131073/79827898-7dc2b980-832a-11ea-8567-d7c54fb546c6.png)
+![image](https://user-images.githubusercontent.com/61131073/79828219-34bf3500-832b-11ea-86f0-f8f820b8f586.png)
     Data akumulasi jumlah units berdasarkan region sudah diperoleh. Tapi format data tersebut 
     belum seperti yang diharapkan. Sekarang kita perlu untuk mengkonversi data tersebut agar 
     sesuai.Lakukan prosedur konversi sehingga fungsi region() menjadi seperti kode berikut:
