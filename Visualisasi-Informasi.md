@@ -164,10 +164,12 @@
 
   - Struktur data yang diharapkan untuk menampilkan data penjualan berdasdarkan bulan di tahun 
     tertentu. Update file *controllers/Visin.php*:
-link
-  
+![image](https://user-images.githubusercontent.com/61131073/79871158-eb90d480-836e-11ea-8e0e-37e65d928695.png)
+![image](https://user-images.githubusercontent.com/61131073/79871168-ef245b80-836e-11ea-8c83-9b7b0a7d852d.png)
+![image](https://user-images.githubusercontent.com/61131073/79871187-f3e90f80-836e-11ea-9184-8e0ca8c9927d.png)
+
   - Selanjutnya, update juga file *views/visin.php*:
-link
+![image](https://user-images.githubusercontent.com/61131073/79871208-f9465a00-836e-11ea-9700-6ef176438306.png)
 
   - Tampilan yang dihasilkan dari program diatas adalah:
-link
+![image](https://user-images.githubusercontent.com/61131073/79871222-fd727780-836e-11ea-826f-eaa987e0f8cd.png)
