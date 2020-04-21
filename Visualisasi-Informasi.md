@@ -70,4 +70,5 @@
 ![image](https://user-images.githubusercontent.com/61131073/79826022-8e246580-8325-11ea-9218-a2adf34c364a.png)
    - Membaca File JSON
      Update file application/controllers/Visin.php menjadi seperti berikut ini:
+![image](https://user-images.githubusercontent.com/61131073/79826087-c0ce5e00-8325-11ea-86dd-6896a2c3e9cc.png)
 
