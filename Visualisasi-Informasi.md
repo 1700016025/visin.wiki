@@ -123,5 +123,6 @@
    Data akumulasi jumlah units berdasarkan region sudah diperoleh. Tapi format data tersebut belum 
    seperti yang diharapkan. Sekarang kita perlu untuk mengkonversi data tersebut agar sesuai. 
    Lakukan prosedur konversi sehingga fungsi region() menjadi seperti kode berikut:
-link
+![image](https://user-images.githubusercontent.com/61131073/79827658-d9407780-8329-11ea-8a8d-782d13bc8bdb.png)
    Perubahan kode diatas akan menghasilkan luaran sebagai berikut:
+![image](https://user-images.githubusercontent.com/61131073/79827671-dd6c9500-8329-11ea-91b0-5d4331b37882.png)
