@@ -67,6 +67,7 @@
      tersebut di repostori Github. Untuk menggunakan file JSON tersebut pada project 
      Codeigniter, buat folder pada proyek Codeigniter visin-gcharts/assets dan letakkan file 
      json di dalamnya.
+![image](https://user-images.githubusercontent.com/61131073/79826022-8e246580-8325-11ea-9218-a2adf34c364a.png)
    - Membaca File JSON
      Update file application/controllers/Visin.php menjadi seperti berikut ini:
 
