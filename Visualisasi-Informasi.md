@@ -159,3 +159,15 @@
 ![image](https://user-images.githubusercontent.com/61131073/79869585-8b992e80-836c-11ea-8c8b-335edce48320.png)
   - Tampilan hasil:
 ![image](https://user-images.githubusercontent.com/61131073/79869603-8fc54c00-836c-11ea-9c76-609c977c6d7f.png)
+
+9. Data Penjualan Berdasarkan Bulan di Tahun Tertentu
+
+  - Struktur data yang diharapkan untuk menampilkan data penjualan berdasdarkan bulan di tahun 
+    tertentu. Update file *controllers/Visin.php*:
+link
+  
+  - Selanjutnya, update juga file *views/visin.php*:
+link
+
+  - Tampilan yang dihasilkan dari program diatas adalah:
+link
