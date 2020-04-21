@@ -148,3 +148,12 @@
 
    Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
 ![image](https://user-images.githubusercontent.com/61131073/79869005-b46cf400-836b-11ea-9083-02e32e2af990.png)
+
+8. Data Penjualan Berdasarkan Produk
+
+  - Update file *controllers/Visin.php*
+link
+  - Update file *views/visin.php*
+link
+  - Tampilan hasil:
+link
