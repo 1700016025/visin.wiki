@@ -138,4 +138,14 @@
 
 7. Data Penjualan Berdasarkan Sales
 
-   Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
+   Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga 
+   menjadi seperti berikut:
+![image](https://user-images.githubusercontent.com/61131073/79868682-327ccb00-836b-11ea-9254-f574bfa66478.png)
+
+![image](https://user-images.githubusercontent.com/61131073/79868697-3872ac00-836b-11ea-9955-8157918255fd.png)
+
+   Update juga file view/visin.php menjadi seperti kode berikut:
+link
+
+Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
+link
