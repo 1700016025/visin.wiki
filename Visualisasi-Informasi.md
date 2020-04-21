@@ -18,6 +18,7 @@
    - Membantu pengguna untuk memperoleh pengetahuan baru tentang sebuah proses.
    - Membantu pengguna untuk menentukan keputusan.
 
+
 2. Menyiapkan Framework Pengembangan
 
    Framework yang digunakan pada visualisasi data ini adalah:
@@ -57,3 +58,15 @@
 ![image](https://user-images.githubusercontent.com/61131073/79758980-0731a780-82a9-11ea-9fa8-a41aece5ebfa.png)
    - Akses melalui localhost/visin-gcharts. Yups! Visualisasi pertama kita berhasil ditampilkan.
 ![image](https://user-images.githubusercontent.com/61131073/79759582-ce460280-82a9-11ea-89b8-f068c4a7e44b.png)
+
+
+3. Menentukan Data Row
+
+   - Menyiapkan Data dalam File JSON
+     Studi kasus ini adalah menggunakan sumber data dari file JSON. Anda dapat memperoleh data 
+     tersebut di repostori Github. Untuk menggunakan file JSON tersebut pada project 
+     Codeigniter, buat folder pada proyek Codeigniter visin-gcharts/assets dan letakkan file 
+     json di dalamnya.
+  - Membaca File JSON
+    Update file application/controllers/Visin.php menjadi seperti berikut ini:
+
