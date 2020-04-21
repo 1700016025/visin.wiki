@@ -130,7 +130,8 @@
    - Visualisasi
      Jika format data sudah sesuai maka selanjutnya adalah memvisualkan data menggunakan Google 
      Charts. Pertama, pastikan kode pada file controllers/Visin.php adalah seperti berikut:
-     link
+![image](https://user-images.githubusercontent.com/61131073/79828876-a186ff00-832c-11ea-9906-931c183346b2.png)
      Jalankan browser maka akan terlihat tampilan seperti berikut:
-     link
+![image](https://user-images.githubusercontent.com/61131073/79828885-a946a380-832c-11ea-8537-bac61692410c.png)
      Jalankan browser maka akan terlihat tampilan seperti berikut:
+![image](https://user-images.githubusercontent.com/61131073/79828896-aea3ee00-832c-11ea-9a5d-cc7b9079fad5.png)
