@@ -69,6 +69,9 @@
      json di dalamnya.
 ![image](https://user-images.githubusercontent.com/61131073/79826022-8e246580-8325-11ea-9218-a2adf34c364a.png)
    - Membaca File JSON
-     Update file application/controllers/Visin.php menjadi seperti berikut ini:
+     Update file *application/controllers/Visin.php* menjadi seperti berikut ini:
 ![image](https://user-images.githubusercontent.com/61131073/79826163-ebb8b200-8325-11ea-92b1-94377d60a415.png)
+   - Untuk sementara kode $this->load->view('visin'); dinonaktifkan terlebih dahulu untuk 
+     memeriksa apakah file json sudah berhasil dibaca. Pembacaan file json tersebut menggunakan 
+     fungsi file_get_contens(). Buka browser utuk memastikan file berhasil terbaca.
 
