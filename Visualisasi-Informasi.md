@@ -102,3 +102,17 @@
    menggunakan 5 problem statement sehingga akan menghasilkan 5 grafik visualisasi. Kita perlu 
    menyusun layout dalam Codeigniter yang kita buat. Update file visin.php menjadi seperti kode 
    berikut:
+![image](https://user-images.githubusercontent.com/61131073/79826995-1dcb1380-8328-11ea-81ed-a094899c3537.png)
+   Selanjutnya layout tersebut akan diisi dengan grafik visualisasi data.
+
+6. Data Penjualan Berdasarkan Region
+
+   - Algoritma Konversi
+     Berdasarkan format data json yang ada, kita perlu untuk mengkonversi sehingga menjadi tabulasi 
+     yang diharapkan. Ikuti algoritma berikut untuk membuatnya:
+      - Buatlah variabel array C.
+      - Lakukan perulangan untuk setiap data.
+      - Jika belum terdapat region yang sama didalam C simpan variabel region dan unit.
+      - Jika terdapat region yang sama dalam C maka jumlahkan unit.
+
+     Algoritma diatas kita konversi dalam PHP:
