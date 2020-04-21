@@ -116,3 +116,6 @@
       - Jika terdapat region yang sama dalam C maka jumlahkan unit.
 
      Algoritma diatas kita konversi dalam PHP:
+![image](https://user-images.githubusercontent.com/61131073/79827412-27a14680-8329-11ea-8daf-a6fc1c39bd10.png)
+    Perhitungan tabulasi menggunakan fungsi region($data). Buka browser maka akan muncul hasil 
+    sebagai berikut:
