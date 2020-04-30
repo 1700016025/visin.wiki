@@ -81,7 +81,10 @@
      Setelah memahami struktur data json yang akan diolah, tahap berikutnya adalah mengkonversi 
      data json tersebut dalam format Array PHP. Update kode pada Visin.php menjadi seperti 
      berikut ini:
-![image](https://user-images.githubusercontent.com/61131073/79826608-22db9300-8327-11ea-98fa-a02ef155dd23.png)
+
+     ![image](https://user-images.githubusercontent.com/61131073/79826608-22db9300-8327-11ea-98fa-a02ef155dd23.png)
+
+
     Kode diatas memiliki tiga tahapan untuk dapat memperoleh data row. Tahapan tersebut adalah:
       - Memaca file json dalam bentuk string dengan variabel $dataStringJson.
       - Mengkonversi data string json menjadi Array Json menggunakan json_decode().
@@ -104,7 +107,10 @@
    menggunakan 5 problem statement sehingga akan menghasilkan 5 grafik visualisasi. Kita perlu 
    menyusun layout dalam Codeigniter yang kita buat. Update file visin.php menjadi seperti kode 
    berikut:
-![image](https://user-images.githubusercontent.com/61131073/79826995-1dcb1380-8328-11ea-81ed-a094899c3537.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/79826995-1dcb1380-8328-11ea-81ed-a094899c3537.png)
+
+
    Selanjutnya layout tersebut akan diisi dengan grafik visualisasi data.
 
 6. Data Penjualan Berdasarkan Region
@@ -118,49 +124,68 @@
       - Jika terdapat region yang sama dalam C maka jumlahkan unit.
 
      Algoritma diatas kita konversi dalam PHP:
-![image](https://user-images.githubusercontent.com/61131073/79827412-27a14680-8329-11ea-8daf-a6fc1c39bd10.png)
+
+     ![image](https://user-images.githubusercontent.com/61131073/79827412-27a14680-8329-11ea-8daf-a6fc1c39bd10.png)
+
     Perhitungan tabulasi menggunakan fungsi region($data). Buka browser maka akan muncul hasil 
     sebagai berikut:
-![image](https://user-images.githubusercontent.com/61131073/79828219-34bf3500-832b-11ea-86f0-f8f820b8f586.png)
+
+    ![image](https://user-images.githubusercontent.com/61131073/79828219-34bf3500-832b-11ea-86f0-f8f820b8f586.png)
+
     Data akumulasi jumlah units berdasarkan region sudah diperoleh. Tapi format data tersebut 
     belum seperti yang diharapkan. Sekarang kita perlu untuk mengkonversi data tersebut agar 
     sesuai.Lakukan prosedur konversi sehingga fungsi region() menjadi seperti kode berikut:
-![image](https://user-images.githubusercontent.com/61131073/79827658-d9407780-8329-11ea-8a8d-782d13bc8bdb.png)
-    Perubahan kode diatas akan menghasilkan luaran sebagai berikut:
-![image](https://user-images.githubusercontent.com/61131073/79827671-dd6c9500-8329-11ea-91b0-5d4331b37882.png)
 
-   - Visualisasi
-     Jika format data sudah sesuai maka selanjutnya adalah memvisualkan data menggunakan Google 
-     Charts. Pertama, pastikan kode pada file controllers/Visin.php adalah seperti berikut:
-![image](https://user-images.githubusercontent.com/61131073/79828876-a186ff00-832c-11ea-9906-931c183346b2.png)
+   ![image](https://user-images.githubusercontent.com/61131073/79827658-d9407780-8329-11ea-8a8d-782d13bc8bdb.png)
+
+    Perubahan kode diatas akan menghasilkan luaran sebagai berikut:
+
+    ![image](https://user-images.githubusercontent.com/61131073/79827671-dd6c9500-8329-11ea-91b0-5d4331b37882.png)
+
+   - Visualisasi Jika format data sudah sesuai maka selanjutnya adalah memvisualkan data menggunakan 
+     Google Charts. Pertama, pastikan kode pada file controllers/Visin.php adalah seperti berikut:
+
+   ![image](https://user-images.githubusercontent.com/61131073/79828876-a186ff00-832c-11ea-9906-931c183346b2.png)
+
      Jalankan browser maka akan terlihat tampilan seperti berikut:
-![image](https://user-images.githubusercontent.com/61131073/79828885-a946a380-832c-11ea-8537-bac61692410c.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/79828885-a946a380-832c-11ea-8537-bac61692410c.png)
+
      Jalankan browser maka akan terlihat tampilan seperti berikut:
-![image](https://user-images.githubusercontent.com/61131073/79828896-aea3ee00-832c-11ea-9a5d-cc7b9079fad5.png)
+
+    ![image](https://user-images.githubusercontent.com/61131073/79828896-aea3ee00-832c-11ea-9a5d-cc7b9079fad5.png)
 
 7. Data Penjualan Berdasarkan Sales
 
    Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga 
    menjadi seperti berikut:
-![image](https://user-images.githubusercontent.com/61131073/79868682-327ccb00-836b-11ea-9254-f574bfa66478.png)
-![image](https://user-images.githubusercontent.com/61131073/79868697-3872ac00-836b-11ea-9955-8157918255fd.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/79868682-327ccb00-836b-11ea-9254-f574bfa66478.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/79868697-3872ac00-836b-11ea-9955-8157918255fd.png)
 
    Update juga file view/visin.php menjadi seperti kode berikut:
-![image](https://user-images.githubusercontent.com/61131073/79868997-afa84000-836b-11ea-8ba7-3ae24fbad519.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/79868997-afa84000-836b-11ea-8ba7-3ae24fbad519.png)
 
    Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
-![image](https://user-images.githubusercontent.com/61131073/79869005-b46cf400-836b-11ea-9083-02e32e2af990.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/79869005-b46cf400-836b-11ea-9083-02e32e2af990.png)
 
 8. Data Penjualan Berdasarkan Produk
 
   - Update file *controllers/Visin.php*
-![image](https://user-images.githubusercontent.com/61131073/79869573-81773000-836c-11ea-98d3-073a798b16a7.png)
-![image](https://user-images.githubusercontent.com/61131073/79869577-85a34d80-836c-11ea-965e-fb86d2837485.png)
+
+  ![image](https://user-images.githubusercontent.com/61131073/79869573-81773000-836c-11ea-98d3-073a798b16a7.png)
+
+  ![image](https://user-images.githubusercontent.com/61131073/79869577-85a34d80-836c-11ea-965e-fb86d2837485.png)
 
   - Update file *views/visin.php*
-![image](https://user-images.githubusercontent.com/61131073/79869585-8b992e80-836c-11ea-8c8b-335edce48320.png)
+
+  ![image](https://user-images.githubusercontent.com/61131073/79869585-8b992e80-836c-11ea-8c8b-335edce48320.png)
   - Tampilan hasil:
-![image](https://user-images.githubusercontent.com/61131073/79869603-8fc54c00-836c-11ea-9c76-609c977c6d7f.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/79869603-8fc54c00-836c-11ea-9c76-609c977c6d7f.png)
 
 9. Data Penjualan Berdasarkan Bulan di Tahun Tertentu
 
