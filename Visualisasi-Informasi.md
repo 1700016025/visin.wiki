@@ -11,8 +11,7 @@
       
    ![image](https://user-images.githubusercontent.com/61131073/79754337-52948780-82a2-11ea-9c79-87e5102750ac.png)
    ![image](https://user-images.githubusercontent.com/61131073/79754567-b28b2e00-82a2-11ea-819c-f6033fd9b3a8.png)
-   ![image](https://user-images.githubusercontent.com/61131073/80662676-ce1dd380-8a1c-11ea-9dae-d4fa77965547.png)
-
+   
    Untuk Apa Visualisasi Data?
    Manfaat dari visualisasi data diantaranya adalah:
    - Memudahkan pengguna melihat, menjelajahi, dan memahami sejumlah informasi sekaligus.
