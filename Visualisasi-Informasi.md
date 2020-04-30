@@ -203,7 +203,7 @@
 
 10. Menambahkan variabel data yang disajikan dalam bentuk grafis
     
-    1 Total Penjualan Pertahun
-    2 Stok Barang
+    - Total Penjualan Pertahun
+    - Stok Barang
 
  ![image](https://user-images.githubusercontent.com/61131073/80662676-ce1dd380-8a1c-11ea-9dae-d4fa77965547.png)
