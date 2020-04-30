@@ -207,3 +207,31 @@
     - Stok Barang
 
  ![image](https://user-images.githubusercontent.com/61131073/80662676-ce1dd380-8a1c-11ea-9dae-d4fa77965547.png)
+
+11 Variable Penjualan Pertahun
+   - Pada bagian ini akan ditampilkan kode-kode yang berkaitan dengan visualisasi yang dimaksud. Untuk membuat visualisasi 
+     penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
+
+   Link
+
+   - Update juga file view/visin.php menjadi seperti kode berikut:
+
+   Link
+
+   - Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
+
+   Link
+
+12. Variable Stok Barang Pertahun
+   - Pada bagian ini akan ditampilkan kode-kode yang berkaitan dengan visualisasi yang dimaksud. Untuk membuat visualisasi 
+     penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
+
+   Link
+
+   - Update juga file view/visin.php menjadi seperti kode berikut:
+
+   Link
+
+   - Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
+
+   Link
