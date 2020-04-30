@@ -200,3 +200,8 @@
 
   - Tampilan yang dihasilkan dari program diatas adalah:
 ![image](https://user-images.githubusercontent.com/61131073/79871222-fd727780-836e-11ea-826f-eaa987e0f8cd.png)
+
+10. Menambahkan variabel data yang disajikan dalam bentuk grafis
+    
+    1) Total Penjualan Pertahun
+    2) Stok Barang
