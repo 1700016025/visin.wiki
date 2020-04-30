@@ -212,15 +212,19 @@
    - Pada bagian ini akan ditampilkan kode-kode yang berkaitan dengan visualisasi yang dimaksud. Untuk membuat visualisasi 
      penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
 
-   Link
+   ![image](https://user-images.githubusercontent.com/61131073/80664887-e85ab000-8a22-11ea-9998-dbc0db030b45.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/80664898-f0b2eb00-8a22-11ea-9a37-4b80a6e75388.png)
 
    - Update juga file view/visin.php menjadi seperti kode berikut:
 
-   Link
+   ![image](https://user-images.githubusercontent.com/61131073/80664909-f8728f80-8a22-11ea-8cef-bf972e7d5e8a.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/80664926-ff010700-8a22-11ea-84c7-e45fdd9afa44.png)
 
    - Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
 
-   Link
+   ![image](https://user-images.githubusercontent.com/61131073/80664938-06c0ab80-8a23-11ea-83f0-642052c99e8a.png)
 
 12. Variable Stok Barang Pertahun
    - Pada bagian ini akan ditampilkan kode-kode yang berkaitan dengan visualisasi yang dimaksud. Untuk membuat visualisasi 
