@@ -230,12 +230,16 @@
    - Pada bagian ini akan ditampilkan kode-kode yang berkaitan dengan visualisasi yang dimaksud. Untuk membuat visualisasi 
      penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
 
-   Link
+   ![image](https://user-images.githubusercontent.com/61131073/80665122-88b0d480-8a23-11ea-9d53-f1a700e6150b.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/80665127-8ea6b580-8a23-11ea-879b-f90249b8e1e0.png)
 
    - Update juga file view/visin.php menjadi seperti kode berikut:
 
-   Link
+   ![image](https://user-images.githubusercontent.com/61131073/80665136-95cdc380-8a23-11ea-9d66-2cc938c2cb28.png)
+
+   ![image](https://user-images.githubusercontent.com/61131073/80665142-9c5c3b00-8a23-11ea-9f60-54ea6d20f377.png)
 
    - Perubahan kode-kode diatas akan menghasilkan tampilan sebagai berikut:
 
-   Link
+   ![image](https://user-images.githubusercontent.com/61131073/80665157-a120ef00-8a23-11ea-989b-1096d2784ff6.png)
